@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/brut_panel"
+    android:padding="10dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#111111"
+        android:id="@+id/ov_status"
+        android:padding="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Captured: 0"/>
+    <Button
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="#ffffff"
+        android:id="@+id/ov_pause"
+        android:background="@drawable/brut_btn_black"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:minWidth="0dp"
+        android:text="⏸ PAUSE"/>
+    <Button
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#111111"
+        android:id="@+id/ov_close"
+        android:background="@drawable/brut_btn_green"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:minWidth="0dp"
+        android:text="✕"/>
+</LinearLayout>

@@ -19,11 +19,21 @@ root, no backup files.
 | Item | Value |
 |---|---|
 | Package | `com.aether.contactsaver` |
-| Components | `CaptureService` (AccessibilityService), capture UI, save layer |
-| State | source lost with the old build host — being restored |
+| Last build | `AutoContactSaver-v0.2.9.apk` (3.1 MB) — attached to the `v0.2.9` release |
+| Manifest version | `versionCode 1`, `versionName 0.1` — the APK's name runs ahead of its own manifest |
+| Source | recovered from the APK, see `NOTES.md` |
 
-The design and source tree existed at `~/contact-saver` on the old host; no APK was ever shipped from it, so this
-repository is the first durable copy.
+The original tree lived at `~/contact-saver` on the host that is now gone. Everything in `src/` and `res/` was
+recovered by decompiling the shipped APK, so it is reference source rather than the original project.
+
+## Layout
+
+```
+src/com/aether/contactsaver/   the app's five classes
+res/                           layouts, drawables, values
+AndroidManifest.xml            decoded manifest
+NOTES.md                       provenance and limits — read before editing
+```
 
 ## Design notes
 
@@ -33,5 +43,6 @@ repository is the first durable copy.
 
 ## Build
 
-Kotlin, standard Android Gradle project — `./gradlew assembleDebug`. Not yet verified on this host (no Android SDK
-or build JDK installed here).
+Needs an Android SDK and JDK, neither of which is on this host — nothing here compiles yet. The rebuild path is the
+same as Castiv: scaffold a Gradle project on `com.aether.contactsaver`, port `CaptureService` first (the a11y
+capture is the part that actually works on device), then `./gradlew assembleDebug`.
